@@ -6,3 +6,4 @@
 .env.*
 *.pem
 *.key
+01_bash_git/scripts/backups/
