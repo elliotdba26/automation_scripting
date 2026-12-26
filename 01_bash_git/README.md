@@ -22,3 +22,10 @@ Run from the project root:
 	bash scripts/analyze-demo.sh
 
 The report is saved in reports/demo-errors.txt
+
+## Backup and configuration
+
+	bash scripts/backup-demo.sh
+	bash scripts/configure-demo.sh
+
+Generated backups are stored in backups/.
