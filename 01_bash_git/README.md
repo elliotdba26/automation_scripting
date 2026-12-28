@@ -29,3 +29,11 @@ The report is saved in reports/demo-errors.txt
 	bash scripts/configure-demo.sh
 
 Generated backups are stored in backups/.
+
+## Local Ansible Demo
+Run from the project root:
+
+    ansible-playbook -i ansible/inventory.yml ansible/demo.yml
+
+The playbook creates backups/demo-managed, sets log_level=ERROR
+and applies directory/file permissions.
